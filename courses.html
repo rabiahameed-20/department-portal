@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Course catalog | Westbridge University
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+  <script defer="" src="js/script.js">
+  </script>
+ </head>
+ <body>
+  <header>
+   <div class="topbar">
+    <div class="wrap">
+     Karachi Campus · Pakistan
+     <span>
+      Academic information portal · Demonstration
+     </span>
+    </div>
+   </div>
+   <div class="brand">
+    <a href="index.html">
+     <span class="seal">
+      W
+     </span>
+     Westbridge University
+     <small>
+      Faculty of Management Sciences | Department of Business Analytics
+     </small>
+    </a>
+    <button aria-controls="nav" aria-expanded="false" id="menu">
+     Menu ☰
+    </button>
+   </div>
+   <nav aria-label="Main navigation" id="nav">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="faculty.html">
+     Faculty
+    </a>
+    <a href="programs.html">
+     Programs
+    </a>
+    <a aria-current="page" href="courses.html">
+     Courses
+    </a>
+    <a href="announcements.html">
+     Announcements
+    </a>
+    <a href="contact.html">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <main>
+   <section class="hero">
+    <div class="wrap">
+     <span class="eyebrow">
+      DISCOVER • LEARN • LEAD
+     </span>
+     <h1>
+      Course catalog
+     </h1>
+     <p>
+      Find sample courses and academic resources.
+     </p>
+    </div>
+   </section>
+   <section class="wrap content">
+    <p>
+     Selected sample BS courses by semester; not a complete degree curriculum.
+    </p>
+    <label for="search">
+     Search by course name or code
+    </label>
+    <input id="search" placeholder="e.g. BA101 or Statistics" type="search"/>
+    <label for="semester">
+     Semester
+    </label>
+    <select id="semester">
+     <option value="all">
+      All semesters
+     </option>
+     <option value="1">
+      Semester 1
+     </option>
+     <option value="2">
+      Semester 2
+     </option>
+     <option value="3">
+      Semester 3
+     </option>
+     <option value="4">
+      Semester 4
+     </option>
+     <option value="5">
+      Semester 5
+     </option>
+     <option value="6">
+      Semester 6
+     </option>
+     <option value="7">
+      Semester 7
+     </option>
+     <option value="8">
+      Semester 8
+     </option>
+    </select>
+    <p aria-live="polite" id="count">
+    </p>
+    <div class="tablewrap">
+     <table>
+      <thead>
+       <tr>
+        <th>
+         Semester
+        </th>
+        <th>
+         Code
+        </th>
+        <th>
+         Course
+        </th>
+        <th>
+         Credits
+        </th>
+        <th>
+         Description
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr data-semester="1">
+        <td>
+         1
+        </td>
+        <td>
+         BA101
+        </td>
+        <td>
+         Introduction to Business Analytics
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         Foundations of data-driven business decisions.
+        </td>
+       </tr>
+       <tr data-semester="2">
+        <td>
+         2
+        </td>
+        <td>
+         BA102
+        </td>
+        <td>
+         Business Statistics
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         Probability, inference and descriptive statistics.
+        </td>
+       </tr>
+       <tr data-semester="3">
+        <td>
+         3
+        </td>
+        <td>
+         BA201
+        </td>
+        <td>
+         Database Management
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         Relational databases and SQL.
+        </td>
+       </tr>
+       <tr data-semester="4">
+        <td>
+         4
+        </td>
+        <td>
+         BA202
+        </td>
+        <td>
+         Data Visualization
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         Dashboards and visual storytelling.
+        </td>
+       </tr>
+       <tr data-semester="5">
+        <td>
+         5
+        </td>
+        <td>
+         BA301
+        </td>
+        <td>
+         Predictive Analytics
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         Regression and forecasting methods.
+        </td>
+       </tr>
+       <tr data-semester="6">
+        <td>
+         6
+        </td>
+        <td>
+         BA302
+        </td>
+        <td>
+         Operations Research
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         Optimization and decision models.
+        </td>
+       </tr>
+       <tr data-semester="7">
+        <td>
+         7
+        </td>
+        <td>
+         BA401
+        </td>
+        <td>
+         Machine Learning
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         Classification and model evaluation.
+        </td>
+       </tr>
+       <tr data-semester="8">
+        <td>
+         8
+        </td>
+        <td>
+         BA402
+        </td>
+        <td>
+         Analytics Capstone
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         Applied business analytics project.
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+    <h2>
+     Academic resources
+    </h2>
+    <a class="btn" download="" href="resources/course-guide.txt">
+     Download sample course guide
+    </a>
+   </section>
+  </main>
+  <footer>
+   <div class="wrap">
+    <div class="footerlinks">
+     <a href="programs.html">
+      Academic programs
+     </a>
+     <a href="faculty.html">
+      Faculty directory
+     </a>
+     <a href="courses.html">
+      Student resources
+     </a>
+     <a href="announcements.html">
+      Noticeboard
+     </a>
+    </div>
+    <strong>
+     Westbridge University | Business Analytics
+    </strong>
+    <p>
+     Unofficial academic demonstration. All institutional details, people and events are fictional samples.
+    </p>
+    <a href="contact.html">
+     Contact directory
+    </a>
+    ·
+    <a href="about.html">
+     About the portal
+    </a>
+   </div>
+  </footer>
+ </body>
+</html>

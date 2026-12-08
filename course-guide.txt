@@ -1,0 +1,11 @@
+WESTBRIDGE UNIVERSITY — SAMPLE COURSE GUIDE
+Fictional academic demonstration
+
+BA101 | Introduction to Business Analytics | 3 credits | Foundations of data-driven business decisions.
+BA102 | Business Statistics | 3 credits | Probability, inference and descriptive statistics.
+BA201 | Database Management | 3 credits | Relational databases and SQL.
+BA202 | Data Visualization | 3 credits | Dashboards and visual storytelling.
+BA301 | Predictive Analytics | 3 credits | Regression and forecasting methods.
+BA302 | Operations Research | 3 credits | Optimization and decision models.
+BA401 | Machine Learning | 3 credits | Classification and model evaluation.
+BA402 | Analytics Capstone | 3 credits | Applied business analytics project.
